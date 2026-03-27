@@ -1,0 +1,23 @@
+{
+    "symbol": "XAUUSD",
+    "timeframe": "M1",
+    "lot_size": 0.02,
+    "take_profit_dollars": 2.0,
+    "lot_multiplier": 1.26,
+    "grid_pip_distance": 50,
+    "max_grid_trades": 10,
+    "max_total_trades": 20,
+    "max_spread_points": 50,
+    "trading_sessions": [
+        {
+            "start": "00:00",
+            "end": "23:59"
+        }
+    ],
+    "use_ai_filter": true,
+    "ema_period": 20,
+    "rsi_period": 14,
+    "rsi_overbought": 70,
+    "rsi_oversold": 30,
+    "state_file": "trading_state.json"
+}
